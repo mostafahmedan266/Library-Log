@@ -1,0 +1,218 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, "Segoe UI", sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+.container {
+  width: min(720px, 92%);
+  margin: 0 auto;
+  padding: 0 0 2rem;
+}
+
+.page-header {
+  background: #1e3a5f;
+  color: #f8fafc;
+  padding: 1.25rem 0;
+  margin-bottom: 1.5rem;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.subtitle {
+  margin: 0.35rem 0 0;
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+}
+
+.card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+  color: #1e3a5f;
+}
+
+.card h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.hint {
+  font-size: 0.88rem;
+  color: #64748b;
+  margin: 0 0 1rem;
+}
+
+.form-row {
+  margin-bottom: 0.75rem;
+}
+
+.form-row label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form-row.inline {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.form-row.inline input {
+  flex: 1;
+  min-width: 160px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+  margin-bottom: 0.5rem;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+kbd {
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  background: #e2e8f0;
+  font-size: 0.85em;
+}
+
+.msg {
+  min-height: 1.4em;
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+}
+
+.msg.subtle {
+  color: #94a3b8;
+  min-height: 1em;
+}
+
+#msg.error,
+#hint.warn {
+  color: #b91c1c;
+}
+
+#msg.ok {
+  color: #15803d;
+}
+
+#bookList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#bookList li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+#bookList li:last-child {
+  border-bottom: 0;
+}
+
+.stats-out {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+}
+
+.stats-out pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, monospace;
+}
+
+#tasks {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+
+#tasks li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0.65rem;
+  margin-bottom: 0.35rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+#tasks li.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+#tasks .title {
+  flex: 1;
+  min-width: 0;
+}
+
+#tasks .toggle {
+  flex-shrink: 0;
+  background: #0d9488;
+  font-size: 0.85rem;
+}
+
+.page-footer {
+  padding: 1rem 0 2rem;
+  font-size: 0.85rem;
+  color: #64748b;
+  text-align: center;
+}
+
+code {
+  font-size: 0.88em;
+  background: #f1f5f9;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}

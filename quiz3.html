@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اختبار تكاملي — Quiz 3</title>
+    <link rel="stylesheet" href="./quiz3.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="container">
+        <h1>اختبار تكاملي — JavaScript + DOM</h1>
+        <p class="subtitle">الأسئلة 1–4 — ملف واحد للتشغيل والمراجعة</p>
+      </div>
+    </header>
+,l
+    <main class="container">
+      <!-- السؤال 1 -->
+      <section class="card" id="q1-library" aria-labelledby="q1-title">
+        <h2 id="q1-title">السؤال 1 — سجل المكتبة</h2>
+        <p class="hint">
+          إضافة كتاب مع التحقق من السنة؛ عرض القائمة بـ <code>createElement</code> و
+          <code>textContent</code> فقط لمحتوى الكتب.
+        </p>
+        <div class="form-row">
+          <label for="title">العنوان</label>
+          <input id="title" name="title" type="text" autocomplete="off" />
+        </div>
+        <div class="form-row">
+          <label for="author">المؤلف</label>
+          <input id="author" name="author" type="text" autocomplete="off" />
+        </div>
+        <div class="form-row">
+          <label for="year">سنة النشر</label>
+          <input id="year" name="year" type="text" inputmode="numeric" autocomplete="off" />
+        </div>
+        <button type="button" id="addBtn">إضافة كتاب</button>
+        <p id="msg" class="msg" role="status"></p>
+        <h3>القائمة</h3>
+        <ul id="bookList"></ul>
+      </section>
+
+      <!-- السؤال 2 -->
+      <section class="card" id="q2-analyzer" aria-labelledby="q2-title">
+        <h2 id="q2-title">السؤال 2 — محلل الإدخال</h2>
+        <p class="hint">
+          <kbd>Ctrl</kbd> + <kbd>Enter</kbd> داخل المربع يشغّل التحليل. الأرقام بصيغة
+          <code>.</code> للكسور (افتراض واضح في الكود).
+        </p>
+        <label for="rawInput">النص الخام (أسطر متعددة)</label>
+        <textarea id="raw" rows="8" placeholder="ألصق أسطرًا..."></textarea>
+        <button type="button" id="analyze">تحليل</button>
+        <div id="stats" class="stats-out" aria-live="polite"></div>
+      </section>
+
+      <!-- السؤال 3 -->
+      <section class="card" id="q3-tasks" aria-labelledby="q3-title">
+        <h2 id="q3-title">السؤال 3 — قائمة مهام ديناميكية</h2>
+        <p class="hint">مستمع نقرة واحد على <code>#tasks</code> (تفويض أحداث).</p>
+        <div class="form-row inline">
+          <input id="taskTitle" type="text" placeholder="عنوان المهمة" />
+          <button type="button" id="addTask">إضافة</button>
+        </div>
+        <p id="hint" class="msg subtle"></p>
+        <ul id="tasks"></ul>
+      </section>
+
+      <!-- السؤال 4 (جزء ب عملي) -->
+      <section class="card" id="q4-dom" aria-labelledby="q4-title">
+        <h2 id="q4-title">السؤال 4 — إصلاح DOM (جزء ب)</h2>
+        <p class="hint">
+          العنصر <code>#maybeMissing</code> غير موجود في الصفحة — الكود الآمن يتجنب الخطأ.
+        </p>
+        <p id="q4-safe-output" class="msg"></p>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="container">
+        <p>الإجابات المكتوبة (مرجع، scope، target/currentTarget): راجع <code>quiz3-NOTES.md</code></p>
+      </div>
+    </footer>
+
+    <script src="./quiz3.js"></script>
+  </body>
+</html>
